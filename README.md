@@ -37,12 +37,12 @@ Every previous version is preserved in the commit history and visible to everyon
 | v9 | 2026-12-14 04:37 | 自选名字与头像、试炼 Boss 与增援波次 | [玩这一版](https://xml97.github.io/jiulong-mist-hunt/versions/v9.html) | [查看](https://github.com/xml97/jiulong-mist-hunt/commit/a2b90a315c3ec39a0d6c51aed17937bdf7394ca4) |
 | v10 | 2026-12-14 04:38 | 取消试炼限时、每波独立怪物模型 | [玩这一版](https://xml97.github.io/jiulong-mist-hunt/versions/v10.html) | [查看](https://github.com/xml97/jiulong-mist-hunt/commit/6853a3ce29703b43d84181a4c4ab03f2219a9fd7) |
 | v11 | 2026-12-14 04:44 | 每学院四个能力、平衡调整、40 个野外套装 | [玩这一版](https://xml97.github.io/jiulong-mist-hunt/versions/v11.html) | [查看](https://github.com/xml97/jiulong-mist-hunt/commit/79046c7b1f29ea86a5b64d9515139aef0972e767) |
-| v12 | 2026-12-14 09:13 | 扩展到七个校园试炼、接驳车终局、建筑参观、学院能力与排名 | 上传中 | [查看](https://github.com/xml97/jiulong-mist-hunt/commit/837f7af9e091c04286d117bca0179fcabe6eb21c) |
-| v13 | 2026-12-14 14:19 | 接入共享排行榜、成绩重试提交 | 上传中 | [查看](https://github.com/xml97/jiulong-mist-hunt/commit/d31cac4af36f7dafb17bc35302142f43ee57c3db) |
-| v14 | 2026-12-14 14:26 | 七个校园试炼：护盾谜题、远程敌人、反击阶段 | 上传中 | [查看](https://github.com/xml97/jiulong-mist-hunt/commit/519fa328f63a6936a17ef24db149b3f93e136c05) |
-| v15 | 2026-12-14 15:09 | 角色重做：精雕面孔、学院礼服、3D 试衣间 | 上传中 | [查看](https://github.com/xml97/jiulong-mist-hunt/commit/fee79914a05cbfaf0033812cd3f58eefd4f24c84) |
-| v16 | 2026-12-14 15:19 | 七个试炼移入校园庭院、地标拾取、纵深近战 | 上传中 | [查看](https://github.com/xml97/jiulong-mist-hunt/commit/92cd377f49c6e5ec684f7ba1d4746bbc3cb44095) |
-| v17 | 2026-12-14 21:53 | 40 套院系专属服装、动态装备、转台控制 | 上传中 | [查看](https://github.com/xml97/jiulong-mist-hunt/commit/cbe12ee0417295f49b4c18a93171175f7b3204c2) |
-| v18 | 2026-12-14 22:24 | 西门胜利巡游：可调速度、镜头与实时路线图（最新版） | 上传中 | [查看](https://github.com/xml97/jiulong-mist-hunt/commit/cded56e2febaa96fb77db1fe50e9aedad5eaab09) |
+| v12 | 2026-12-14 09:13 | 扩展到七个校园试炼、接驳车终局、建筑参观、学院能力与排名 | [玩这一版](https://xml97.github.io/jiulong-mist-hunt/versions/v12.html) | [查看](https://github.com/xml97/jiulong-mist-hunt/commit/837f7af9e091c04286d117bca0179fcabe6eb21c) |
+| v13 | 2026-12-14 14:19 | 接入共享排行榜、成绩重试提交 | [玩这一版](https://xml97.github.io/jiulong-mist-hunt/versions/v13.html) | [查看](https://github.com/xml97/jiulong-mist-hunt/commit/d31cac4af36f7dafb17bc35302142f43ee57c3db) |
+| v14 | 2026-12-14 14:26 | 七个校园试炼：护盾谜题、远程敌人、反击阶段 | [玩这一版](https://xml97.github.io/jiulong-mist-hunt/versions/v14.html) | [查看](https://github.com/xml97/jiulong-mist-hunt/commit/519fa328f63a6936a17ef24db149b3f93e136c05) |
+| v15 | 2026-12-14 15:09 | 角色重做：精雕面孔、学院礼服、3D 试衣间 | [玩这一版](https://xml97.github.io/jiulong-mist-hunt/versions/v15.html) | [查看](https://github.com/xml97/jiulong-mist-hunt/commit/fee79914a05cbfaf0033812cd3f58eefd4f24c84) |
+| v16 | 2026-12-14 15:19 | 七个试炼移入校园庭院、地标拾取、纵深近战 | [玩这一版](https://xml97.github.io/jiulong-mist-hunt/versions/v16.html) | [查看](https://github.com/xml97/jiulong-mist-hunt/commit/92cd377f49c6e5ec684f7ba1d4746bbc3cb44095) |
+| v17 | 2026-12-14 21:53 | 40 套院系专属服装、动态装备、转台控制 | [玩这一版](https://xml97.github.io/jiulong-mist-hunt/versions/v17.html) | [查看](https://github.com/xml97/jiulong-mist-hunt/commit/cbe12ee0417295f49b4c18a93171175f7b3204c2) |
+| v18 | 2026-12-14 22:24 | 西门胜利巡游：可调速度、镜头与实时路线图（最新版） | [玩这一版](https://xml97.github.io/jiulong-mist-hunt/versions/v18.html) | [查看](https://github.com/xml97/jiulong-mist-hunt/commit/cded56e2febaa96fb77db1fe50e9aedad5eaab09) |
 
 Each historical version is labeled with its number, time (Beijing), and changelog above.
