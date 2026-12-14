@@ -16,6 +16,12 @@
 
 **[点击开始游戏 | Play now](https://xml97.github.io/jiulong-mist-hunt/)**
 
+**分享给朋友 | Share** · 点击下方代码框右上角的复制按钮，即可复制最新版游戏链接。
+
+```text
+https://xml97.github.io/jiulong-mist-hunt/
+```
+
 手机和电脑浏览器均可打开。Works on both mobile and desktop browsers.
 
 ## v19 地图更新说明
