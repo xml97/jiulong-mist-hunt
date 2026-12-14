@@ -13,3 +13,9 @@
 **[点击开始游戏 | Play now](https://xml97.github.io/jiulong-mist-hunt/)**
 
 手机和电脑浏览器均可打开。Works on both mobile and desktop browsers.
+
+## 历史版本 | Version History
+
+每次更新的旧版本都保留在提交记录里，任何人都可以查看：[查看全部历史版本](https://github.com/xml97/jiulong-mist-hunt/commits/main/)
+
+Every previous version is preserved in the commit history and visible to everyone: [Browse version history](https://github.com/xml97/jiulong-mist-hunt/commits/main/)
