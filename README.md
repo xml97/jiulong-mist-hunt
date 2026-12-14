@@ -1,18 +1,29 @@
-# 雾猎 · 九龙湖 | Jiulong Mist Hunt
+# 九龙湖·校园大逃亡 | Jiulong Mist Hunt
+
+<!-- latest -->
+**最新版本 v19** · 按米重建九龙湖校区，更新建筑轮廓、道路和 3 座 400 米跑道，重算 51 点导航及西门校车环线
+<!-- end -->
 
 ## 中文介绍
 
-《雾猎 · 九龙湖》是一款第一人称校园追逐游戏，场景取材于东南大学九龙湖校区。在雾气弥漫的校园里穿行、躲避与追逐，整个游戏只用一个 HTML 文件实现，无需安装，打开浏览器即可游玩。
+选择学院和角色，在九龙湖校园里躲避追击。集齐 51 枚印章抵达西门，或击败全部 10 种追猎者，即可获胜。支持第一、第三人称视角、七个可选秘境和本地存档。
 
 ## English
 
-**Jiulong Mist Hunt** is a first-person campus chase game set at the Jiulong Lake campus of Southeast University. Slip through the foggy campus, evade and pursue — the entire game ships as a single HTML file. No installation needed; just open it in your browser.
+**Jiulong Mist Hunt** is a first- and third-person campus chase game set at the Jiulong Lake campus of Southeast University. Slip through the foggy campus, evade and pursue — the entire game ships as a single HTML file. No installation needed; just open it in your browser.
 
 ## 在线游玩 | Play Online
 
 **[点击开始游戏 | Play now](https://xml97.github.io/jiulong-mist-hunt/)**
 
 手机和电脑浏览器均可打开。Works on both mobile and desktop browsers.
+
+## v19 地图更新说明
+
+- 采用本地米制坐标，按照 [OpenStreetMap 校区数据](https://www.openstreetmap.org/way/171389014) 重建 201 个建筑轮廓、396 段道路和步道，调整湖岸、九曲桥与出入口。
+- 桃园、梅园和橘园操场均改为八道，游戏内第一道测量线一圈 400 米。地图新增 200 米比例尺。
+- 重新计算 51 个主打卡点的导航与约 12.77 公里的西门往返巡游。旧存档保留进度，恢复在上次打卡点或新出生点。
+- 楼高、内部布局、部分院系和商铺位置仍为估算。游戏数据不能替代实地测绘。地图数据 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)，ODbL 1.0。
 
 ## 历史版本 | Version History
 
@@ -22,27 +33,30 @@ Every previous version is preserved in the commit history and visible to everyon
 
 ## 版本列表 | Versions
 
-每个历史版本都有编号、时间和更新说明，点开即可区分。时间为北京时间。
+每版均可直接游玩，时间为北京时间。同一浏览器内的历史版本可能共用本地存档。
 
-| 版本 | 时间 | 更新内容 | 在线游玩 | 提交记录 |
+| 版本 | 北京时间 | 更新内容 | 在线游玩 | 提交记录 |
 |---|---|---|---|---|
-| v1 | 2026-12-13 20:53 | 首版发布 | [玩这一版](https://xml97.github.io/jiulong-mist-hunt/versions/v1.html) | [查看](https://github.com/xml97/jiulong-mist-hunt/commit/67f9216d9dcb7552fae2b7686cdcd156a9a5aca8) |
-| v2 | 2026-12-13 22:51 | 校园巡游：40 个院系、51 个打卡点 | [玩这一版](https://xml97.github.io/jiulong-mist-hunt/versions/v2.html) | [查看](https://github.com/xml97/jiulong-mist-hunt/commit/0a258e07d06e58f9d4c7d7b8b20fc8efdc1fc365) |
-| v3 | 2026-12-13 23:38 | 校园能力、房间探索、追逐镜头 | [玩这一版](https://xml97.github.io/jiulong-mist-hunt/versions/v3.html) | [查看](https://github.com/xml97/jiulong-mist-hunt/commit/a21f30135a1a6fa79f7428752f459022f722dbfd) |
-| v4 | 2026-12-13 23:48 | 常驻按键图例与技能提示 | [玩这一版](https://xml97.github.io/jiulong-mist-hunt/versions/v4.html) | [查看](https://github.com/xml97/jiulong-mist-hunt/commit/7b9eb49b41db39ea65137d8dca6631f8e3fe999b) |
-| v5 | 2026-12-14 04:05 | 新封面与标题、自定义名字、本地存档位 | [玩这一版](https://xml97.github.io/jiulong-mist-hunt/versions/v5.html) | [查看](https://github.com/xml97/jiulong-mist-hunt/commit/b576b4bfe583598f955862e4e315f8d096103514) |
-| v6 | 2026-12-14 04:09 | 九龙湖逃脱主题、昼夜与雨天循环 | [玩这一版](https://xml97.github.io/jiulong-mist-hunt/versions/v6.html) | [查看](https://github.com/xml97/jiulong-mist-hunt/commit/da631dcbddc32ac5feb1632e69ac91e439835f61) |
-| v7 | 2026-12-14 04:30 | 五个街机试炼、学院终结技、十兽胜利路线 | [玩这一版](https://xml97.github.io/jiulong-mist-hunt/versions/v7.html) | [查看](https://github.com/xml97/jiulong-mist-hunt/commit/bcd70330c390cee06d26dc67e7b80ea9c224a49e) |
-| v8 | 2026-12-14 04:32 | 胜利庆典：51 站角色巡游与西门终局 | [玩这一版](https://xml97.github.io/jiulong-mist-hunt/versions/v8.html) | [查看](https://github.com/xml97/jiulong-mist-hunt/commit/15fa82823140bba5c95946b42241ef313614a16b) |
-| v9 | 2026-12-14 04:37 | 自选名字与头像、试炼 Boss 与增援波次 | [玩这一版](https://xml97.github.io/jiulong-mist-hunt/versions/v9.html) | [查看](https://github.com/xml97/jiulong-mist-hunt/commit/a2b90a315c3ec39a0d6c51aed17937bdf7394ca4) |
-| v10 | 2026-12-14 04:38 | 取消试炼限时、每波独立怪物模型 | [玩这一版](https://xml97.github.io/jiulong-mist-hunt/versions/v10.html) | [查看](https://github.com/xml97/jiulong-mist-hunt/commit/6853a3ce29703b43d84181a4c4ab03f2219a9fd7) |
-| v11 | 2026-12-14 04:44 | 每学院四个能力、平衡调整、40 个野外套装 | [玩这一版](https://xml97.github.io/jiulong-mist-hunt/versions/v11.html) | [查看](https://github.com/xml97/jiulong-mist-hunt/commit/79046c7b1f29ea86a5b64d9515139aef0972e767) |
-| v12 | 2026-12-14 09:13 | 扩展到七个校园试炼、接驳车终局、建筑参观、学院能力与排名 | [玩这一版](https://xml97.github.io/jiulong-mist-hunt/versions/v12.html) | [查看](https://github.com/xml97/jiulong-mist-hunt/commit/837f7af9e091c04286d117bca0179fcabe6eb21c) |
-| v13 | 2026-12-14 14:19 | 接入共享排行榜、成绩重试提交 | [玩这一版](https://xml97.github.io/jiulong-mist-hunt/versions/v13.html) | [查看](https://github.com/xml97/jiulong-mist-hunt/commit/d31cac4af36f7dafb17bc35302142f43ee57c3db) |
-| v14 | 2026-12-14 14:26 | 七个校园试炼：护盾谜题、远程敌人、反击阶段 | [玩这一版](https://xml97.github.io/jiulong-mist-hunt/versions/v14.html) | [查看](https://github.com/xml97/jiulong-mist-hunt/commit/519fa328f63a6936a17ef24db149b3f93e136c05) |
-| v15 | 2026-12-14 15:09 | 角色重做：精雕面孔、学院礼服、3D 试衣间 | [玩这一版](https://xml97.github.io/jiulong-mist-hunt/versions/v15.html) | [查看](https://github.com/xml97/jiulong-mist-hunt/commit/fee79914a05cbfaf0033812cd3f58eefd4f24c84) |
-| v16 | 2026-12-14 15:19 | 七个试炼移入校园庭院、地标拾取、纵深近战 | [玩这一版](https://xml97.github.io/jiulong-mist-hunt/versions/v16.html) | [查看](https://github.com/xml97/jiulong-mist-hunt/commit/92cd377f49c6e5ec684f7ba1d4746bbc3cb44095) |
-| v17 | 2026-12-14 21:53 | 40 套院系专属服装、动态装备、转台控制 | [玩这一版](https://xml97.github.io/jiulong-mist-hunt/versions/v17.html) | [查看](https://github.com/xml97/jiulong-mist-hunt/commit/cbe12ee0417295f49b4c18a93171175f7b3204c2) |
-| v18 | 2026-12-14 22:24 | 西门胜利巡游：可调速度、镜头与实时路线图（最新版） | [玩这一版](https://xml97.github.io/jiulong-mist-hunt/versions/v18.html) | [查看](https://github.com/xml97/jiulong-mist-hunt/commit/cded56e2febaa96fb77db1fe50e9aedad5eaab09) |
+| v1 | 2026-12-13 20:53 | 首版发布 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v1.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/67f9216d9dcb7552fae2b7686cdcd156a9a5aca8) |
+| v2 | 2026-12-13 22:51 | 校园巡游：40 个院系、51 个打卡点 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v2.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/0a258e07d06e58f9d4c7d7b8b20fc8efdc1fc365) |
+| v3 | 2026-12-13 23:38 | 校园能力、房间探索、追逐镜头 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v3.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/a21f30135a1a6fa79f7428752f459022f722dbfd) |
+| v4 | 2026-12-13 23:48 | 常驻按键图例与技能提示 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v4.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/7b9eb49b41db39ea65137d8dca6631f8e3fe999b) |
+| v5 | 2026-12-14 04:05 | 新封面与标题、自定义名字、本地存档位 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v5.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/b576b4bfe583598f955862e4e315f8d096103514) |
+| v6 | 2026-12-14 04:09 | 九龙湖逃脱主题、昼夜与雨天循环 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v6.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/da631dcbddc32ac5feb1632e69ac91e439835f61) |
+| v7 | 2026-12-14 04:30 | 五个街机试炼、学院终结技、十兽胜利路线 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v7.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/bcd70330c390cee06d26dc67e7b80ea9c224a49e) |
+| v8 | 2026-12-14 04:32 | 胜利庆典：51 站角色巡游与西门终局 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v8.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/15fa82823140bba5c95946b42241ef313614a16b) |
+| v9 | 2026-12-14 04:37 | 自选名字与头像、试炼 Boss 与增援波次 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v9.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/a2b90a315c3ec39a0d6c51aed17937bdf7394ca4) |
+| v10 | 2026-12-14 04:38 | 取消试炼限时、每波独立怪物模型 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v10.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/6853a3ce29703b43d84181a4c4ab03f2219a9fd7) |
+| v11 | 2026-12-14 04:44 | 每学院四个能力、平衡调整、40 个野外套装 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v11.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/79046c7b1f29ea86a5b64d9515139aef0972e767) |
+| v12 | 2026-12-14 09:13 | 扩展到七个校园试炼、接驳车终局、建筑参观、学院能力与排名 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v12.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/837f7af9e091c04286d117bca0179fcabe6eb21c) |
+| v13 | 2026-12-14 14:19 | 接入共享排行榜、成绩重试提交 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v13.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/d31cac4af36f7dafb17bc35302142f43ee57c3db) |
+| v14 | 2026-12-14 14:26 | 七个校园试炼：护盾谜题、远程敌人、反击阶段 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v14.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/519fa328f63a6936a17ef24db149b3f93e136c05) |
+| v15 | 2026-12-14 15:09 | 角色重做：精雕面孔、学院礼服、3D 试衣间 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v15.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/fee79914a05cbfaf0033812cd3f58eefd4f24c84) |
+| v16 | 2026-12-14 15:19 | 七个试炼移入校园庭院、地标拾取、纵深近战 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v16.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/92cd377f49c6e5ec684f7ba1d4746bbc3cb44095) |
+| v17 | 2026-12-14 21:53 | 40 套院系专属服装、动态装备、转台控制 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v17.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/cbe12ee0417295f49b4c18a93171175f7b3204c2) |
+| v18 | 2026-12-14 22:24 | 西门胜利巡游：可调速度、镜头与实时路线图 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v18.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/cded56e2febaa96fb77db1fe50e9aedad5eaab09) |
+| v19 | 2026-12-14 23:16 | 按米重建九龙湖校区，更新建筑轮廓、道路和 3 座 400 米跑道，重算 51 点导航及西门校车环线 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v19.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/d9b2ec15f39aeb311d366fb85766142b90f48ccc) |
 
-Each historical version is labeled with its number, time (Beijing), and changelog above.
+## 发布新版本
+
+在发布仓库中运行 `node release.cjs <已测试的正式HTML文件> "中文更新说明"`。脚本先核对历史版本，再同步更新首页、独立版本文件和本页版本表，一起提交并推送。部署完成后，核验首页与新增版本的文件内容。
