@@ -45,6 +45,9 @@ if(!sync){
  if(!html.includes('九龙湖')||!html.includes('</html>')||html.includes('window.testGame='))throw Error('请选择正式游戏文件')
  if(html===fs.readFileSync('index.html','utf8').replaceAll('\r\n','\n'))throw Error('游戏文件未变化，不重复发布')
  const n=table.length+1,version='versions/v'+n+'.html'
+ const data=html.match(/<script type="application\/json" id="releaseData">([^<]+)<\/script>/)
+ const latest=data&&JSON.parse(data[1])[0]
+ if(latest?.version!==n||latest.changes.join('；')!==note)throw Error('游戏内版本号或更新说明与发布内容不一致，请修改 src/releases.json 并重新构建')
  fs.writeFileSync(version,html,{flag:'wx'})
  fs.writeFileSync('index.html',html)
  changes.push('index.html',version)
