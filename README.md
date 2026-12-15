@@ -1,7 +1,7 @@
 # 九龙湖·校园大逃亡 | Jiulong Mist Hunt
 
 <!-- latest -->
-**最新版本 v21** · 七校秘境新增 JJK 挑飞、JKJ 回血和三连命中后 2.5 秒内接 U 终结，支持快速连按；待机防护保留生命和连击数；下调首领血量与伤害，取消末阶段强制破甲，简化封印
+**最新版本 v22** · 每个新版本首次打开时，自动展示本次更新。关闭后，同一浏览器不再重复弹出。；主菜单新增「更新说明」，可随时查看当前版本和历次改动。
 <!-- end -->
 
 ## 中文介绍
@@ -63,7 +63,8 @@ Every previous version is preserved in the commit history and visible to everyon
 | v18 | 2026-12-14 22:24 | 西门胜利巡游：可调速度、镜头与实时路线图 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v18.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/cded56e2febaa96fb77db1fe50e9aedad5eaab09) |
 | v19 | 2026-12-14 23:16 | 按米重建九龙湖校区，更新建筑轮廓、道路和 3 座 400 米跑道，重算 51 点导航及西门校车环线 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v19.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/d9b2ec15f39aeb311d366fb85766142b90f48ccc) |
 | v20 | 2026-12-15 00:05 | 七校秘境改为 21 段地标街机战，加入八向转身、跳击、Shift 定向闪避、弹道预警和两翼增援，每关 36–51 名杂兵 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v20.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/f6e7a44388b24edbe59f4dba5f1f34af0ab5534f) |
-| v21 | 2026-12-15 14:29 | 七校秘境新增 JJK 挑飞、JKJ 回血和三连命中后 2.5 秒内接 U 终结，支持快速连按；待机防护保留生命和连击数；下调首领血量与伤害，取消末阶段强制破甲，简化封印 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v21.html) | [历史](https://github.com/xml97/jiulong-mist-hunt/commits/main/index.html) |
+| v21 | 2026-12-15 14:29 | 七校秘境新增 JJK 挑飞、JKJ 回血和三连命中后 2.5 秒内接 U 终结，支持快速连按；待机防护保留生命和连击数；下调首领血量与伤害，取消末阶段强制破甲，简化封印 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v21.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/8852e72769d94f765b7a286fdbb67772725d92bc) |
+| v22 | 2026-12-15 14:38 | 每个新版本首次打开时，自动展示本次更新。关闭后，同一浏览器不再重复弹出。；主菜单新增「更新说明」，可随时查看当前版本和历次改动。 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v22.html) | [历史](https://github.com/xml97/jiulong-mist-hunt/commits/main/index.html) |
 
 ## 发布新版本
 
