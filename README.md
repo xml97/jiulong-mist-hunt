@@ -6,13 +6,23 @@
 
 ## 中文介绍
 
-选择学院和角色，在九龙湖校园里躲避追击。集齐 51 枚印章抵达西门，或击败全部 10 种追猎者，即可获胜。支持电脑和手机游玩，可切换第一、第三人称视角，挑战七个可选秘境，随时存档。通关后坐上校车绕校园一圈，再看看自己在总榜和学院榜上的名次。
+从李文正图书馆跑到九曲桥，身后的脚步声越来越近。你会拐进教学楼，借楼梯甩开追猎者，还是沿湖冲向西门？
 
-如果你喜欢这趟九龙湖冒险，欢迎点亮仓库右上角的 ⭐ Star，也可以把下方链接分享给同学，一起挑战最快通关时间！（非官方）
+**《九龙湖·校园大逃亡》是一款以九龙湖校区为原型的 3D 追逐游戏。** 游戏按 **1:1 比例** 重建校园平面地图，参考真实地理数据还原了 201 个建筑轮廓和 396 段道路与步道。在桃园、梅园、橘园的操场上，沿第一道跑一圈都是 400 米。你可以走进 197 栋建筑，楼高和室内布局则根据玩法做了调整。
+
+从 **40 个学院**中选一个，带上学院专属技能出发。你可以集齐 51 枚印章后抵达西门，也可以闯入七个隐藏秘境解锁大招，反击并击败全部 10 种追猎者。两条路线可以同时推进，先完成任意一条就能获胜。通关后，坐上从西门出发的校车，慢慢看一遍刚才没来得及看的校园，再去总榜和学院榜看看自己的名次。
+
+手机和电脑打开链接就能玩，支持第一、第三人称切换和本地存档。
+
+如果你在游戏里认出了每天上课走的那条路，欢迎点亮仓库右上角的 **⭐ Star**，也把游戏分享给同学，看看谁最先逃出九龙湖！
+
+**本游戏由个人制作，非学校官方作品。**
 
 ## English
 
-**Jiulong Mist Hunt** is a first- and third-person campus chase game set at the Jiulong Lake campus of Southeast University. Slip through the foggy campus, evade and pursue — the entire game ships as a single HTML file. No installation needed; just open it in your browser.
+**Jiulong Mist Hunt** is a 3D chase through a 1:1 scale map of the Jiulong Lake campus. Explore 197 buildings with interiors adapted for gameplay. Collect 51 stamps and reach the West Gate, or unlock special moves in seven hidden challenges and defeat all ten pursuers. Play in your phone or desktop browser, then take a victory lap on the campus bus.
+
+If you enjoyed the game, give it a **⭐ Star** and share it with a friend! This is an independent project, not an official university release.
 
 ## 在线游玩 | Play Online
 
