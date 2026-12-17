@@ -18,6 +18,14 @@
 
 **本游戏由个人制作，非学校官方作品。**
 
+### 游戏特色
+
+- 🗺️ **真实的九龙湖**：李文正图书馆前立着「止于至善」校训石；桃园商业街的苏果超市和打印店、兰园的好想来和罗森、东南大学路上的东大邮政，都能找到门面走进去。
+- 🏢 **每栋楼都能进**：楼里分好几层，有走廊、教室、楼梯和电梯，电梯可以自选楼层。追猎者会跟着你进楼、爬楼梯，但进不了电梯。
+- 🎓 **40 个学院，男女两套造型**：每个学院有自己的服装、装备和专属技能，开局从自家学院楼门口出发。
+- ⚔️ **七校秘境**：四牌楼、丁家桥、江北、苏州、无锡、南通、成贤，每关 20 景，穿过讲堂、书库和实验室，破解阵眼、迎击援军，最后迎战三阶段首领；电脑和手机都能出招。
+- 🌦️ **昼夜与天气**：昼夜交替、雨天和实时光影，通关后乘校车伴着校歌巡游校园。
+
 ## English
 
 **Jiulong Mist Hunt** is a 3D chase through a 1:1 scale map of the Jiulong Lake campus. Explore 197 buildings with interiors adapted for gameplay. Collect 51 stamps and reach the West Gate, or unlock special moves in seven hidden challenges and defeat all ten pursuers. Play in your phone or desktop browser, then take a victory lap on the campus bus.
