@@ -26,11 +26,17 @@
 - ⚔️ **七校秘境**：四牌楼、丁家桥、江北、苏州、无锡、南通、成贤，每关 20 景，穿过讲堂、书库和实验室，破解阵眼、迎击援军，最后迎战三阶段首领；电脑和手机都能出招。
 - 🌦️ **昼夜与天气**：昼夜交替、雨天和实时光影，通关后乘校车伴着校歌巡游校园。
 
+### 特别致谢
+
+特别感谢土木工程学院 **沈拓** 参与了每一轮测试。
+
 ## English
 
 **Jiulong Mist Hunt** is a 3D chase through a 1:1 scale map of the Jiulong Lake campus. Explore 197 buildings with interiors adapted for gameplay. Collect 51 stamps and reach the West Gate, or unlock special moves in seven hidden challenges and defeat all ten pursuers. Play in your phone or desktop browser, then take a victory lap on the campus bus.
 
 If you enjoyed the game, give it a **⭐ Star** and share it with a friend! This is an independent project, not an official university release.
+
+Special thanks to **Shen Tuo** from the School of Civil Engineering for testing every round.
 
 ## 在线游玩 | Play Online
 
