@@ -1,7 +1,7 @@
 # 九龙湖·校园大逃亡 | Jiulong Mist Hunt
 
 <!-- latest -->
-**最新版本 v39** · 主菜单新增「GitHub 仓库」入口，点击即可在新标签页查看游戏仓库和更新记录；开局时如果排行榜服务器连不上或拒绝访问（例如所在网络或地区无法使用），不再卡在昵称核对，可以直接离线游玩，成绩先存本机，联网后自动上传
+**最新版本 v39** · 主菜单新增「GitHub 仓库」入口，点击即可在新标签页查看游戏仓库和更新记录；优化联网：更多网络环境下可以直接开始游戏，并正常显示实时排行榜、在线人数和交流广场
 <!-- end -->
 
 ## 中文介绍
@@ -107,7 +107,7 @@ Every previous version is preserved in the commit history and visible to everyon
 | v36 | 2026-12-18 04:59 | 学生角色在 Blender 中重新建模：身体、双手和衣服连成一体并绑定骨骼，跑动、出招和跳跃时肩肘膝自然弯曲，手指分明，衣褶带烘焙阴影；十种校服版型分别重做：学位袍、实验服、西装、燕尾服、卫衣、飞行夹克、工装、铠甲、叠层长衫和运动服，女生版本配百褶裙。四十个学院沿用原有帽子、装备、徽章和配色；修复 22 个学院的主题色在三维场景中显示为白色的问题，这些学院的装备和校服恢复各自颜色 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v36.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/1f39cc5c3826041d2c21481b64d7a398e2361fe2) |
 | v37 | 2026-12-18 06:51 | 十种追猎者在 Blender 中重新建模：身体连成一体并绑定骨骼，驼背、长臂利爪和反关节腿随奔跑与扑击自然弯曲。按物种分别做出湿毛、羽毛、鬃毛、藤蔓、甲壳、湿皮、破布、羊毛、蛾绒和熔岩甲片，鹿头骨、鹿角和各自的头冠、骨翼保留；七校秘境的七位首领重做主体：雕刻面具带眉骨、鼻梁和发光的双眼，长袍有衣褶和金边，宽袖配金色护手，原有头冠、扇翼和飘带保留；秘境守军和精英换上带蒙皮的盔甲：头盔面罩、胸甲护肩、护腿和战靴按校区配色，武器、盾牌和旗帜沿用 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v37.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/0aaf2115977710d2854ce6c8efb3e69ab1e94d86) |
 | v38 | 2026-12-18 07:36 | 优化大屏自动画质，降低开局和快速转向时的渲染负担；持续掉帧时更快降低渲染分辨率，帧率稳定后逐步恢复清晰度；自动画质忽略后台时间和异常长帧，减少偶发停顿引起的画质波动 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v38.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/dc8394632f7e18234a5f5a1baa9b3aea53ad6910) |
-| v39 | 2026-12-18 07:48 | 主菜单新增「GitHub 仓库」入口，点击即可在新标签页查看游戏仓库和更新记录；开局时如果排行榜服务器连不上或拒绝访问（例如所在网络或地区无法使用），不再卡在昵称核对，可以直接离线游玩，成绩先存本机，联网后自动上传 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v39.html) | [历史](https://github.com/xml97/jiulong-mist-hunt/commits/main/index.html) |
+| v39 | 2026-12-18 07:48 | 主菜单新增「GitHub 仓库」入口，点击即可在新标签页查看游戏仓库和更新记录；优化联网：更多网络环境下可以直接开始游戏，并正常显示实时排行榜、在线人数和交流广场 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v39.html) | [历史](https://github.com/xml97/jiulong-mist-hunt/commits/main/index.html) |
 
 ## 发布新版本
 
