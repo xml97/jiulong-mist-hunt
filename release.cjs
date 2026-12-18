@@ -7,15 +7,16 @@ const read=(...args)=>git(...args).toString().trim()
 const stamp=ms=>new Date(ms+8*3600000).toISOString().slice(0,16).replace('T',' ')
 const site='https://xml97.github.io/jiulong-mist-hunt/'
 const commit='https://github.com/xml97/jiulong-mist-hunt/commit/'
-// A published version revised in place (index.html and versions/vN.html rewritten together later) stays one
-// version: drop the superseded commit whose page differs from the archive when the next commit matches it.
 const pages=read('log','--reverse','--format=%H %ct','--','index.html').split(/\r?\n/).map(line=>line.split(' '))
+const blobs=new Map(),blob=sha=>{if(!blobs.has(sha))blobs.set(sha,read('rev-parse',sha+':index.html'));return blobs.get(sha)}
 const history=[]
 for(const [i,entry] of pages.entries()){
- const archive='versions/v'+(history.length+1)+'.html',next=pages[i+1]
- if(next&&fs.existsSync(archive)){
+ // A version revised in place (possibly several times) stays one version: skip pages superseded by a later
+ // page that equals the archive kept for this version.
+ const archive='versions/v'+(history.length+1)+'.html'
+ if(fs.existsSync(archive)){
   const kept=read('rev-parse','HEAD:'+archive)
-  if(read('rev-parse',entry[0]+':index.html')!==kept&&read('rev-parse',next[0]+':index.html')===kept)continue
+  if(blob(entry[0])!==kept&&pages.slice(i+1).some(e=>blob(e[0])===kept))continue
  }
  history.push(entry)
 }
