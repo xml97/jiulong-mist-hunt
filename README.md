@@ -1,7 +1,7 @@
 # 九龙湖·校园大逃亡 | Jiulong Mist Hunt
 
 <!-- latest -->
-**最新版本 v53** · 单车和汽车撞障碍物累计 10 次才损坏，持续顶墙只计一次，遇到怪物仍停车并抵挡一次攻击；修复租车时可能卡在建筑边界的问题，附近没有安全位置时不扣金币；减少远处停车区、楼门雨棚和路灯光晕的绘制，白天跳过光晕更新
+**最新版本 v54** · 按 F8 或点截图保存 PNG，记录纯游戏画面，不含操作按钮；按 F9 或点录像开始或停止，录入游戏声音，单段最长 3 分钟；校园模式暂停或结束时自动停止录像，本次页面内可重新下载最近的截图和录像
 <!-- end -->
 
 ## 中文介绍
@@ -121,7 +121,8 @@ Every previous version is preserved in the commit history and visible to everyon
 | v50 | 2026-12-21 16:44 | 加固车辆碰撞边界：单车与汽车彻底禁止进入任何建筑内部，同时增大校园树干碰撞体，车辆撞树将正常触发阻挡与碰撞计数而不再穿树；修复人物跑步时衣服穿模与消失问题：关闭蒙皮服装视锥误剔除、开启双面渲染与深度偏移保护，并柔和跑步四肢摆幅；手机端新增独立「怪视角」按钮，支持一键切换怪物跟拍视角；鼠标左键双击（连点两次）靠近车辆即可快速上车；路标升级为沿路 3D 视口投影指示：移除右上角列表，改为在道路视野中柔和标示附近未打卡点及实时距离，自动避让准星与防重叠；优化楼内下楼体验：放宽上下楼楼梯触发区，并支持在 2F 及以上走下楼楼梯、按 B 键（或手机端「进/下楼」按钮）或乘电梯顺畅下楼 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v50.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/c3cf4f3fa47d3be54c9f5b3785691feecca7649a) |
 | v51 | 2026-12-23 00:59 | 提前加载室内场景，减少首次进楼和换层时的停顿；复用打卡路标，优化转向时的镜头碰撞检测和自动画质；室内贴墙移动更顺，门框附近辅助绕行，收近跟随镜头以减少视角跳变 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v51.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/b7b31426f86c1092fa244c3fc63fb3050bfa2a5e) |
 | v52 | 2026-12-23 02:48 | 校园街景换新：重做轿车与 SUV，增加溜背车身、五辐轮毂、贯穿式尾灯与车顶行李架；普通楼门换用木格栅雨棚和铜色包边，沿路换装暖光方灯；路边车辆和街景构件分区批量绘制，保留原有停车位、入口与打卡路线 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v52.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/3dbe9d315aeeee5ed2c705b3e73ef8bb604e644a) |
-| v53 | 2026-12-23 13:58 | 单车和汽车撞障碍物累计 10 次才损坏，持续顶墙只计一次，遇到怪物仍停车并抵挡一次攻击；修复租车时可能卡在建筑边界的问题，附近没有安全位置时不扣金币；减少远处停车区、楼门雨棚和路灯光晕的绘制，白天跳过光晕更新 | [直接游玩](https://jiulong-night-xml97.pages.dev/) | [历史](https://github.com/xml97/jiulong-mist-hunt/commits/main/versions) |
+| v53 | 2026-12-23 13:58 | 单车和汽车撞障碍物累计 10 次才损坏，持续顶墙只计一次，遇到怪物仍停车并抵挡一次攻击；修复租车时可能卡在建筑边界的问题，附近没有安全位置时不扣金币；减少远处停车区、楼门雨棚和路灯光晕的绘制，白天跳过光晕更新 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v53.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/f382d684c1204717cec782edd3229881b74995fa) |
+| v54 | 2026-12-23 18:17 | 按 F8 或点截图保存 PNG，记录纯游戏画面，不含操作按钮；按 F9 或点录像开始或停止，录入游戏声音，单段最长 3 分钟；校园模式暂停或结束时自动停止录像，本次页面内可重新下载最近的截图和录像 | [直接游玩](https://jiulong-night-xml97.pages.dev/) | [历史](https://github.com/xml97/jiulong-mist-hunt/commits/main/versions) |
 
 ## 发布新版本
 
