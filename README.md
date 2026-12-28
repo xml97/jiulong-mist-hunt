@@ -1,7 +1,7 @@
 # 九龙湖·校园大逃亡 | Jiulong Mist Hunt
 
 <!-- latest -->
-**最新版本 v65** · 接入 meshoptimizer 对战甲与技能网格执行 GPU 顶点缓存重排优化，提升渲染效率；升级校园路面、草坪与建筑饰面为完整 PBR 材质，增强夜景与路灯反射层次；重构决战与大招特效为多轨道 3D 粒子发射器，新增双层冲击波、冲天能量光柱与重力火星；接入 Jolt Physics 风格的切向贴墙滑行碰撞解析，改善斜墙、建筑拐角与狭窄室内的移动手感；接入 Recast Navigation 寻路验证与帧预算保护机制，避免复杂建筑群追猎时单帧掉帧
+**最新版本 v66** · 新增金币军火技能库（按 B 或点右下按钮随时购买并暂停游戏），包含 5 个价格档次共 30 种可消耗强力技能（刀枪气功炮雷冰陨石奇点等），均配详细介绍、剩余次数、专属 3D 特效与专属技能 BGM；新增全局角色血条显示与金币补血（急救包/全效治疗），血量归零结束游戏，并在逃跑地图稀缺刷新技能包与医药包；支持用商店技能直接攻击追猎者与秘境首领，击败追猎者可获得专属追猎者能力加成
 <!-- end -->
 
 ## 中文介绍
@@ -133,7 +133,8 @@ Every previous version is preserved in the commit history and visible to everyon
 | v62 | 2026-12-28 16:51 | 取消斗笠、发髻和古装配饰，恢复校园穿搭与自然发型；第三人称跑动镜头跟随实际前进方向，修复掉头和斜跑时正脸朝向镜头的问题；鼠标回到中心或锁定后清除旧方向，修正转身与停步衔接 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v62.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/ca8bf6752a3d0ca1a583d91ac3b550af03e98d5d) |
 | v63 | 2026-12-28 17:03 | 移除跑动时悬空的背部学院字牌，保留胸章；使用 Godot 制作首领与追猎者的分层战甲、晶刃和发光刻纹；修复首领悬浮和决战待机免伤，增加地面追击、蓄力和落地反击；升级双方奥义的立体冲击波、碎晶和命中音效 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v63.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/307d4203867c6c47d4ac21e6e2cd2db93d5b3879) |
 | v64 | 2026-12-28 17:14 | 新增楼层索引与找出口按钮，按 I 查看本楼楼层与出口，按 O 切换离楼导航；一楼增设并编号出入口，按可走路线指引至门外，高层先引导至电梯或下行楼梯；优化室内转向、贴墙滑行与过门响应，缩短鼠标点按后的持续移动时间 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v64.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/659db21a6d580c8013ad090d38d091e1499a643f) |
-| v65 | 2026-12-28 23:41 | 接入 meshoptimizer 对战甲与技能网格执行 GPU 顶点缓存重排优化，提升渲染效率；升级校园路面、草坪与建筑饰面为完整 PBR 材质，增强夜景与路灯反射层次；重构决战与大招特效为多轨道 3D 粒子发射器，新增双层冲击波、冲天能量光柱与重力火星；接入 Jolt Physics 风格的切向贴墙滑行碰撞解析，改善斜墙、建筑拐角与狭窄室内的移动手感；接入 Recast Navigation 寻路验证与帧预算保护机制，避免复杂建筑群追猎时单帧掉帧 | [直接游玩](https://jiulong-night-xml97.pages.dev/) | [历史](https://github.com/xml97/jiulong-mist-hunt/commits/main/versions) |
+| v65 | 2026-12-28 23:41 | 接入 meshoptimizer 对战甲与技能网格执行 GPU 顶点缓存重排优化，提升渲染效率；升级校园路面、草坪与建筑饰面为完整 PBR 材质，增强夜景与路灯反射层次；重构决战与大招特效为多轨道 3D 粒子发射器，新增双层冲击波、冲天能量光柱与重力火星；接入 Jolt Physics 风格的切向贴墙滑行碰撞解析，改善斜墙、建筑拐角与狭窄室内的移动手感；接入 Recast Navigation 寻路验证与帧预算保护机制，避免复杂建筑群追猎时单帧掉帧 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v65.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/6591f5957fbad433f89deff5da5e7116275bf254) |
+| v66 | 2026-12-29 00:13 | 新增金币军火技能库（按 B 或点右下按钮随时购买并暂停游戏），包含 5 个价格档次共 30 种可消耗强力技能（刀枪气功炮雷冰陨石奇点等），均配详细介绍、剩余次数、专属 3D 特效与专属技能 BGM；新增全局角色血条显示与金币补血（急救包/全效治疗），血量归零结束游戏，并在逃跑地图稀缺刷新技能包与医药包；支持用商店技能直接攻击追猎者与秘境首领，击败追猎者可获得专属追猎者能力加成 | [直接游玩](https://jiulong-night-xml97.pages.dev/) | [历史](https://github.com/xml97/jiulong-mist-hunt/commits/main/versions) |
 
 ## 发布新版本
 
