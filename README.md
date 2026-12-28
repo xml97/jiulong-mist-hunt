@@ -1,7 +1,7 @@
 # 九龙湖·校园大逃亡 | Jiulong Mist Hunt
 
 <!-- latest -->
-**最新版本 v61** · 重做男女角色发型，改为束发、鬓发和随跑动摆动的长马尾；换上竹编斗笠、叠层围巾与麻布色衣装，保留学院徽章；调整面部比例、肤色过渡与帽檐高度
+**最新版本 v62** · 取消斗笠、发髻和古装配饰，恢复校园穿搭与自然发型；第三人称跑动镜头跟随实际前进方向，修复掉头和斜跑时正脸朝向镜头的问题；鼠标回到中心或锁定后清除旧方向，修正转身与停步衔接
 <!-- end -->
 
 ## 中文介绍
@@ -129,7 +129,8 @@ Every previous version is preserved in the commit history and visible to everyon
 | v58 | 2026-12-27 04:57 | 移除手机端多余的打卡按钮和旧版按键提示，步行、骑车或开车经过信标自动打卡；提升高像素密度手机的画面清晰度，提高自动和高画质模式的渲染分辨率上限，修正手机低画质档的像素限制 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v58.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/68daa775ba2b47b13e87979bcac8249b94f0eec5) |
 | v59 | 2026-12-28 11:39 | 用 Godot 重塑角色头部轮廓、鼻梁与眼窝，更新男女角色面部贴图和服装材质；采用 Godot 制作立体信标、刀光、冲击环与碎晶模型，升级校园和秘境中的动作表现；冲刺增加前倾摆臂、扬尘和短尾迹，轻击、重击与奥义采用不同的挥击轨迹和收招动作；命中火花对准击退前的位置，秘境奥义落空时不再误报命中，低画质减少粒子数量；地图新增 Godot 三维校园俯瞰，围绕当前位置拖动旋转和缩放，首次打开时加载 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v59.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/63a5c779a64c9cfdf88b24c7ac3077f70d90e631) |
 | v60 | 2026-12-28 13:05 | 40 个学院的男女角色采用 80 张独立面部贴图，调整脸型与发型；换上校园日常服装和学院徽章，移除大型建筑背饰；步行、骑行和开车按实际移动方向即时转身，修复急转侧移和倒跑；增加室内贴墙间距，收拢摆臂，减少肩膀穿墙 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v60.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/fd512b65f1d09d2f183e83e31b7ff11ec3d29c85) |
-| v61 | 2026-12-28 13:11 | 重做男女角色发型，改为束发、鬓发和随跑动摆动的长马尾；换上竹编斗笠、叠层围巾与麻布色衣装，保留学院徽章；调整面部比例、肤色过渡与帽檐高度 | [直接游玩](https://jiulong-night-xml97.pages.dev/) | [历史](https://github.com/xml97/jiulong-mist-hunt/commits/main/versions) |
+| v61 | 2026-12-28 13:11 | 重做男女角色发型，改为束发、鬓发和随跑动摆动的长马尾；换上竹编斗笠、叠层围巾与麻布色衣装，保留学院徽章；调整面部比例、肤色过渡与帽檐高度 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v61.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/66fcf505d443120911dda9dfc5439aa07f954d2a) |
+| v62 | 2026-12-28 16:51 | 取消斗笠、发髻和古装配饰，恢复校园穿搭与自然发型；第三人称跑动镜头跟随实际前进方向，修复掉头和斜跑时正脸朝向镜头的问题；鼠标回到中心或锁定后清除旧方向，修正转身与停步衔接 | [直接游玩](https://jiulong-night-xml97.pages.dev/) | [历史](https://github.com/xml97/jiulong-mist-hunt/commits/main/versions) |
 
 ## 发布新版本
 
