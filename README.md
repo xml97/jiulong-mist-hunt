@@ -1,7 +1,7 @@
 # 九龙湖·校园大逃亡 | Jiulong Mist Hunt
 
 <!-- latest -->
-**最新版本 v72** · 将 WASD 移动、Space 回头、G 金币商店、Z 释放技能直接整合进右侧原有按键栏内部，并将金币商店按钮与已购技能栏按正常文档流顺排在按键栏正下方，彻底杜绝任何界面覆盖
+**最新版本 v73** · 调整右侧按键栏中 WASD 与 Space 按键矩形框为自适应宽度并增加左右内边距，修复文字超出按键框的问题
 <!-- end -->
 
 ## 中文介绍
@@ -140,7 +140,8 @@ Every previous version is preserved in the commit history and visible to everyon
 | v69 | 2026-12-29 01:23 | 将金币商店按钮与操作提示条移至屏幕右侧中下部（截图/录像按钮上方），避免遮挡左下角雷达小地图，视野更清晰 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v69.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/69a05090e749234e126a3d56663e60691b80d06e) |
 | v70 | 2026-12-29 01:35 | 将金币商店按钮移至右上中段安全区（right:14px; top:108px），彻底避开右下角技能/冲刺/截图栏与左下角雷达，无任何文字重叠；在屏幕底部居中新增常驻紧凑快捷键栏（11px），全程保留 WASD 移动、Space 回头、Shift 冲刺、G 金币商店、Z 释放技能、V 视角切换提示 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v70.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/8367d512e31bfdb133a5e6f70b4fd8dca5fb2da6) |
 | v71 | 2026-12-29 01:45 | 将常驻按键说明栏与已购技能快捷栏移至屏幕右侧（金币商店按钮正下方），字体统一放大至 14px 与右侧 HUD 一致，不再遮挡底部血条与下方文字 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v71.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/74aed0bae08be80a5751f930de62f9bb5ca4cc48) |
-| v72 | 2026-12-29 02:07 | 将 WASD 移动、Space 回头、G 金币商店、Z 释放技能直接整合进右侧原有按键栏内部，并将金币商店按钮与已购技能栏按正常文档流顺排在按键栏正下方，彻底杜绝任何界面覆盖 | [直接游玩](https://jiulong-night-xml97.pages.dev/) | [历史](https://github.com/xml97/jiulong-mist-hunt/commits/main/versions) |
+| v72 | 2026-12-29 02:08 | 将 WASD 移动、Space 回头、G 金币商店、Z 释放技能直接整合进右侧原有按键栏内部，并将金币商店按钮与已购技能栏按正常文档流顺排在按键栏正下方，彻底杜绝任何界面覆盖 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v72.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/ca8e35dab032cf2b76a9e635e6fee900af2c982a) |
+| v73 | 2026-12-29 02:15 | 调整右侧按键栏中 WASD 与 Space 按键矩形框为自适应宽度并增加左右内边距，修复文字超出按键框的问题 | [直接游玩](https://jiulong-night-xml97.pages.dev/) | [历史](https://github.com/xml97/jiulong-mist-hunt/commits/main/versions) |
 
 ## 发布新版本
 
