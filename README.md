@@ -1,7 +1,7 @@
 # 九龙湖·校园大逃亡 | Jiulong Mist Hunt
 
 <!-- latest -->
-**最新版本 v58** · 移除手机端多余的打卡按钮和旧版按键提示，步行、骑车或开车经过信标自动打卡；提升高像素密度手机的画面清晰度，提高自动和高画质模式的渲染分辨率上限，修正手机低画质档的像素限制
+**最新版本 v59** · 用 Godot 重塑角色头部轮廓、鼻梁与眼窝，更新男女角色面部贴图和服装材质；采用 Godot 制作立体信标、刀光、冲击环与碎晶模型，升级校园和秘境中的动作表现；冲刺增加前倾摆臂、扬尘和短尾迹，轻击、重击与奥义采用不同的挥击轨迹和收招动作；命中火花对准击退前的位置，秘境奥义落空时不再误报命中，低画质减少粒子数量；地图新增 Godot 三维校园俯瞰，围绕当前位置拖动旋转和缩放，首次打开时加载
 <!-- end -->
 
 ## 中文介绍
@@ -126,7 +126,8 @@ Every previous version is preserved in the commit history and visible to everyon
 | v55 | 2026-12-23 19:00 | 内置有声录像取消 3 分钟限制，按 F9 或点击录像开始和保存，按 F8 或点击截图保存 PNG；暂停、打开地图或切到后台时暂停录像，返回后续录同一文件，进出秘境不再自动分段；录制前检查游戏声音，静音时提示先开启声音 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v55.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/181cc9fe6a6a9d5658dececec7501b6939dfd9fc) |
 | v56 | 2026-12-26 17:29 | 弱网下昵称校验超过 1.5 秒即可离线开局，减少点击进入后的等待；加快校园数据解码，进入时显示加载状态；修复刚走出楼门就被自动送回室内的问题，仍可手动进门 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v56.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/ceb959658d178d91e52609d4519d685d828a6ebd) |
 | v57 | 2026-12-26 23:05 | 提高自动画质清晰度，优化抗锯齿、远处地面纹理和阴影；轿车和越野车增加透明车窗、座椅、方向盘、仪表和中控屏，驾驶汽车时按 V 切换车内视角；提高内置录像码率，修复 75 章战绩同步和备份恢复 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v57.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/0ca2fa8bf681dbf893ac0504e1abd1cbba2119d0) |
-| v58 | 2026-12-27 04:57 | 移除手机端多余的打卡按钮和旧版按键提示，步行、骑车或开车经过信标自动打卡；提升高像素密度手机的画面清晰度，提高自动和高画质模式的渲染分辨率上限，修正手机低画质档的像素限制 | [直接游玩](https://jiulong-night-xml97.pages.dev/) | [历史](https://github.com/xml97/jiulong-mist-hunt/commits/main/versions) |
+| v58 | 2026-12-27 04:57 | 移除手机端多余的打卡按钮和旧版按键提示，步行、骑车或开车经过信标自动打卡；提升高像素密度手机的画面清晰度，提高自动和高画质模式的渲染分辨率上限，修正手机低画质档的像素限制 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v58.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/68daa775ba2b47b13e87979bcac8249b94f0eec5) |
+| v59 | 2026-12-28 11:39 | 用 Godot 重塑角色头部轮廓、鼻梁与眼窝，更新男女角色面部贴图和服装材质；采用 Godot 制作立体信标、刀光、冲击环与碎晶模型，升级校园和秘境中的动作表现；冲刺增加前倾摆臂、扬尘和短尾迹，轻击、重击与奥义采用不同的挥击轨迹和收招动作；命中火花对准击退前的位置，秘境奥义落空时不再误报命中，低画质减少粒子数量；地图新增 Godot 三维校园俯瞰，围绕当前位置拖动旋转和缩放，首次打开时加载 | [直接游玩](https://jiulong-night-xml97.pages.dev/) | [历史](https://github.com/xml97/jiulong-mist-hunt/commits/main/versions) |
 
 ## 发布新版本
 
