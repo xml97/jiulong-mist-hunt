@@ -1,7 +1,7 @@
 # 九龙湖·校园大逃亡 | Jiulong Mist Hunt
 
 <!-- latest -->
-**最新版本 v69** · 将金币商店按钮与操作提示条移至屏幕右侧中下部（截图/录像按钮上方），避免遮挡左下角雷达小地图，视野更清晰
+**最新版本 v70** · 将金币商店按钮移至右上中段安全区（right:14px; top:108px），彻底避开右下角技能/冲刺/截图栏与左下角雷达，无任何文字重叠；在屏幕底部居中新增常驻紧凑快捷键栏（11px），全程保留 WASD 移动、Space 回头、Shift 冲刺、G 金币商店、Z 释放技能、V 视角切换提示
 <!-- end -->
 
 ## 中文介绍
@@ -137,7 +137,8 @@ Every previous version is preserved in the commit history and visible to everyon
 | v66 | 2026-12-29 00:13 | 新增金币军火技能库（按 B 或点右下按钮随时购买并暂停游戏），包含 5 个价格档次共 30 种可消耗强力技能（刀枪气功炮雷冰陨石奇点等），均配详细介绍、剩余次数、专属 3D 特效与专属技能 BGM；新增全局角色血条显示与金币补血（急救包/全效治疗），血量归零结束游戏，并在逃跑地图稀缺刷新技能包与医药包；支持用商店技能直接攻击追猎者与秘境首领，击败追猎者可获得专属追猎者能力加成 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v66.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/da1d705409d17d927323353fd3be9bab30d42a93) |
 | v67 | 2026-12-29 01:00 | 修复技能商店档位、购买与治疗按钮无法点击的问题（打开商店自动释放鼠标锁定并拦截穿透点击）；将技能商店快捷键由 B 改为 G，避免与进入建筑冲突；统一 G 与 Esc 退出商店逻辑，不再误触发游戏退出/暂停界面；将技能商店按钮移至左下安全区，避免遮挡右下角截图与录像按钮，并明确标注按 V 或点击底部按钮释放技能；新增击败追猎者后的 30 秒安全缓冲期；越靠后的追猎者与秘境首领血量更厚、伤害更高 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v67.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/494a097d0b28165c81dcc1a3e535d681170785fd) |
 | v68 | 2026-12-29 01:15 | 将释放已购技能快捷键由 V 改为 Z，彻底解除与第三人称视角切换（V）的按键冲突；在游戏界面左下角新增常驻操作提示，明确说明按 G 用金币购买技能/血包、按 Z 或点击底部技能释放；在技能商店内新增独立的「补血/医药包」标签页，支持直接用金币购买急救血包、强效医疗包与全效治疗箱；优化鼠标控制、普通攻击与技能释放灵敏度：商店开关自动清理鼠标状态，非锁定视角下也可直接左/右键攻击，并扩大商店技能有效射程与破隐判定 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v68.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/2c1911bb2be37d3547d0f8f702f436fd12e4a7a8) |
-| v69 | 2026-12-29 01:23 | 将金币商店按钮与操作提示条移至屏幕右侧中下部（截图/录像按钮上方），避免遮挡左下角雷达小地图，视野更清晰 | [直接游玩](https://jiulong-night-xml97.pages.dev/) | [历史](https://github.com/xml97/jiulong-mist-hunt/commits/main/versions) |
+| v69 | 2026-12-29 01:23 | 将金币商店按钮与操作提示条移至屏幕右侧中下部（截图/录像按钮上方），避免遮挡左下角雷达小地图，视野更清晰 | [直接游玩](https://xml97.github.io/jiulong-mist-hunt/versions/v69.html) | [提交](https://github.com/xml97/jiulong-mist-hunt/commit/69a05090e749234e126a3d56663e60691b80d06e) |
+| v70 | 2026-12-29 01:35 | 将金币商店按钮移至右上中段安全区（right:14px; top:108px），彻底避开右下角技能/冲刺/截图栏与左下角雷达，无任何文字重叠；在屏幕底部居中新增常驻紧凑快捷键栏（11px），全程保留 WASD 移动、Space 回头、Shift 冲刺、G 金币商店、Z 释放技能、V 视角切换提示 | [直接游玩](https://jiulong-night-xml97.pages.dev/) | [历史](https://github.com/xml97/jiulong-mist-hunt/commits/main/versions) |
 
 ## 发布新版本
 
